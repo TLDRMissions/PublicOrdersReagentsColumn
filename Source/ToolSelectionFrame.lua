@@ -45,7 +45,7 @@ local function handleButtonClick(stat)
     
     local activeToolSlot = getActiveToolSlotID()
     if not activeToolSlot then return end
-    if not C_PaperDollInfo.CanCursorCanGoInSlot(getActiveToolSlotID()) then return end
+    if not C_PaperDollInfo.CursorCanGoInSlot(getActiveToolSlotID()) then return end
     
     if itemLink == getProfessionDB()[stat] then
         getProfessionDB()[stat] = nil
