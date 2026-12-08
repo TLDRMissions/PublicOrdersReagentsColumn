@@ -40,6 +40,12 @@ do
         self:ClearAllPoints()
         self:SetPoint("BOTTOMRIGHT", nil, "BOTTOMLEFT", (x / uiScale) + 40, (y / uiScale) - 10)
     end)
+    
+    ProfessionsFrame.OrdersPage.OrderView.OrderInfo.StartOrderButton:HookScript("OnClick", function()
+        if ticker then
+            ticker:Cancel()
+        end
+    end)
 end
 
 do 
